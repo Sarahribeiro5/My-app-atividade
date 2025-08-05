@@ -1,0 +1,9 @@
+.card {
+    background: white;
+    border-radius: 8px;
+  }
+  .title {
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
